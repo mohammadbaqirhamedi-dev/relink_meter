@@ -26,7 +26,7 @@ jobs:
       - name: Build APK with Flet
         run: |
           pip install flet requests
-          flet build apk --project "ReLink Monitor" --android-permissions android.permission.INTERNET android.permission.ACCESS_NETWORK_STATE
+          flet build apk --project "ReLink Monitor" --android-permissions android.permission.INTERNET=True android.permission.ACCESS_NETWORK_STATE=True
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
