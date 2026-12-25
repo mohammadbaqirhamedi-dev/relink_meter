@@ -46,9 +46,9 @@ def main(page: ft.Page):
         "online_macs": set(),
         "running": True
     }
-storage_dir = os.getenv("FLET_APP_STORAGE_DATA") or os.path.dirname(os.path.abspath(__file__))
-db_path = os.path.join(storage_dir, "relink_usage.db")
-pause_flag = os.path.join(storage_dir, "paused.flag")
+    storage_dir = os.getenv("FLET_APP_STORAGE_DATA") or os.path.dirname(os.path.abspath(__file__))
+    db_path = os.path.join(storage_dir, "relink_usage.db")
+    pause_flag = os.path.join(storage_dir, "paused.flag")
     conn = sqlite3.connect(db_path, timeout=10)
     c = conn.cursor()
     c.execute("""
